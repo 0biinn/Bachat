@@ -1,0 +1,6 @@
+{
+  "appId": "com.bachat.challenge365",
+  "appName": "बचत",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}

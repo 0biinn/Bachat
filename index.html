@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10140f">
+  <meta name="description" content="Bachat — 365 day savings challenge">
+  <title>बचत — 365 Day Challenge</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/bachat-logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <img class="brand-logo" src="assets/bachat-logo.png" alt="बचत app logo">
+        <span>बचत</span>
+      </div>
+      <span class="year-pill">2027 CHALLENGE</span>
+    </header>
+
+    <section class="summary card">
+      <p class="eyebrow">YOUR SAVINGS</p>
+      <div class="total" id="total">₹0</div>
+      <p class="goal">of ₹66,795 goal</p>
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      <div class="progress-meta">
+        <span><b id="completedCount">0</b> / 365 numbers</span>
+        <span><b id="progressPercent">0%</b> complete</span>
+      </div>
+    </section>
+
+    <div class="section-heading">
+      <h1>Choose an amount</h1>
+      <span>Tap any number</span>
+    </div>
+    <section class="numbers-card card">
+      <div class="save-row">
+        <input id="amountInput" type="number" min="1" max="365" inputmode="numeric" placeholder="Choose 1–365" aria-label="Amount number">
+        <button id="saveButton" class="primary-button">Save</button>
+      </div>
+      <div class="number-grid" id="numberGrid" aria-label="Numbers from 1 to 365"></div>
+    </section>
+
+    <div class="section-heading reminders-heading">
+      <h2>Reminders</h2><span>3 times a day</span>
+    </div>
+    <section class="reminders-card card">
+      <label class="reminder-row"><span class="reminder-label"><span class="reminder-icon">☀</span><span><b>Morning</b><small>First reminder</small></span></span><input type="time" id="time1" value="09:00"></label>
+      <label class="reminder-row"><span class="reminder-label"><span class="reminder-icon">◷</span><span><b>Afternoon</b><small>Second reminder</small></span></span><input type="time" id="time2" value="14:00"></label>
+      <label class="reminder-row"><span class="reminder-label"><span class="reminder-icon">☾</span><span><b>Evening</b><small>Third reminder</small></span></span><input type="time" id="time3" value="20:00"></label>
+      <div class="reminder-actions">
+        <button class="secondary-button" id="previewButton">▶ Preview tone</button>
+        <button class="secondary-button" id="enableButton">Enable alerts</button>
+      </div>
+      <p class="small-note">Tap Enable alerts once to allow notifications and exact alarms. Reminders then ring daily, even when the app is closed.</p>
+    </section>
+    <footer>Small steps. Strong habits.</footer>
+  </main>
+  <audio id="warningAudio" src="assets/warning-tone.mp3" preload="auto"></audio>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
