@@ -11,6 +11,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Arrange files into folders
+        run: |
+          mkdir -p www/assets scripts
+          for f in index.html style.css app.js manifest.webmanifest sw.js; do
+            if [ -f "$f" ]; then mv "$f" www/; fi
+          done
+          for f in bachat-logo.png warning-tone.mp3; do
+            if [ -f "$f" ]; then mv "$f" www/assets/; fi
+          done
+          if [ -f patch_android.py ]; then mv patch_android.py scripts/; fi
+          ls -R www scripts
+
       - uses: actions/setup-node@v4
         with:
           node-version: 20
