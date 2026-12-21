@@ -1,16 +1,14 @@
 {
   "name": "बचत — 365 Day Saving Challenge",
   "short_name": "बचत",
+  "description": "Track your 365-day savings challenge offline.",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#10140f",
   "theme_color": "#10140f",
   "icons": [
-    {
-      "src": "assets/bachat-logo.png",
-      "sizes": "any",
-      "type": "image/png",
-      "purpose": "any maskable"
-    }
+    { "src": "assets/bachat-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/bachat-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
   ]
 }
